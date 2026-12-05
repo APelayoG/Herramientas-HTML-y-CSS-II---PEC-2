@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ponentes - Jornadas Literarias</title>
+  <link rel="stylesheet" href="assets/styles/main.scss">
+</head>
+<body>
+  <include src="./views/header.html"></include>
+
+  <main class="container my-5">
+    <h1 class="mb-4 text-center">Ponentes Invitados</h1>
+
+    <div class="c-flex-speakers">
+      <article class="c-flex-speakers__item">
+        <div class="c-card-container">
+          <div class="c-speaker-card border rounded overflow-hidden shadow-sm">
+            <a
+              href="assets/images/ponente1.jpg"
+              class="glightbox"
+              data-title="Ana García - Novelista y Ensayista"
+              data-type="image"
+              data-description="Conferencia: &quot;La estructura narrativa en la novela negra contemporánea&quot;."
+              data-desc-position="bottom"
+            >
+              <img src="assets/images/ponente1.jpg" alt="Ana García" class="c-speaker-card__image img-fluid">
+            </a>
+            <div class="c-speaker-card__body">
+              <h2 class="h5 text-primary">Ana García</h2>
+              <p class="text-muted mb-2">Novelista y Ensayista</p>
+              <p class="small">Conferencia: "La estructura narrativa en la novela negra contemporánea".</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="c-flex-speakers__item">
+        <div class="c-card-container">
+          <div class="c-speaker-card border rounded overflow-hidden shadow-sm">
+            <a
+              href="assets/images/ponente2.jpg"
+              class="glightbox c-speaker-card__media"
+              data-title="Carlos Mendoza - Poeta y Crítico Literario"
+              data-type="image"
+              data-description="Taller: &quot;Métrica libre y nuevas voces en la lírica actual&quot;."
+              data-desc-position="bottom"
+            >
+            <img src="assets/images/ponente2.jpg" alt="Carlos Mendoza" class="c-speaker-card__image img-fluid">
+            </a>
+            <div class="c-speaker-card__body">
+              <h2 class="h5 text-primary">Carlos Mendoza</h2>
+              <p class="text-muted mb-2">Poeta y Crítico Literario</p>
+              <p class="small">Taller: "Métrica libre y nuevas voces en la lírica actual".</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+<include src="./views/footer.html"></include>
+  <script  type="module"  src="assets/scripts/main.js" type="module"></script>
+</body>
+</html>

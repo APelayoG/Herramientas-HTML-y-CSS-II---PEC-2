@@ -1,0 +1,26 @@
+@use "../variables" as vars;
+@layer base, components;
+
+@layer components {
+  .c-article-content {
+    container-type: inline-size;
+    container-name: article-body;
+
+    :is(h1, h2, h3) {
+      font-family: Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+
+    figure:has(figcaption) {
+      padding: 1rem;
+      background-color: var(--bs-light);
+      border-radius: vars.$border-radius;
+    }
+  }
+
+  @container article-body (min-width: 600px) {
+    .c-article-content figure:has(figcaption) {
+      padding: 1.5rem;
+    }
+  }
+}

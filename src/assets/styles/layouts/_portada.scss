@@ -1,0 +1,46 @@
+@use "../variables" as vars;
+@layer base, components;
+
+.c-poster-grid {
+  display: block;
+  margin-bottom: 2rem;
+
+  &__header, &__media, &__details {
+    margin-bottom: 1.5rem;
+  }
+}
+
+
+@supports (display: grid) {
+  .c-poster-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+
+    &__header {
+      grid-column: 1 / -1;
+      text-align: center;
+    }
+
+    &__media {
+      grid-column: 1 / span 7;
+    }
+
+    &__details {
+      grid-column: 8 / span 5;
+      background-color: var(--bs-light);
+      padding: 2rem;
+      border-radius: $border-radius;
+    }
+  }
+
+  
+  @container details-box (max-width: 320px) {
+    .c-poster-grid__details {
+      padding: 1.25rem;
+      text-align: center;
+    }
+  }
+}
+
